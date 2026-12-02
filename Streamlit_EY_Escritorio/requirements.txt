@@ -1,0 +1,4 @@
+streamlit>=1.67,<2
+requests>=2.32,<3
+azure-storage-blob>=12.22,<13
+azure-identity>=1.19,<2
